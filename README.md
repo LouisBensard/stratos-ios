@@ -43,13 +43,13 @@ Stratos combines modern software engineering practices and cutting-edge technolo
 - **Firebase & Google Cloud Platform (GCP)**: Serves as the backbone for the app's server-side operations including data storage, server functions, backups, API security and hosting.
 - **TypeScript Cloud Functions**: Extensively used for writing scalable and efficient server-side logic hosted on GCP, enhancing backend functionality and security.
 
-### iii - Data Engineering and Machine Learning
-- **Python**: The primary language used for all data engineering and machine learning tasks, enabling sophisticated data analysis and the development of recommendation systems.
-  - **Pandas** and **NumPy**: For data manipulation and numerical operations.
-  - **SciPy** and **Scikit-Learn**: Employed for advanced data analysis and machine learning tasks.
-  - **TensorFlow**: Used for developing and training deep learning models.
-  - **PyTorch**: Also employed for building and training advanced neural network models.
- 
+### iii - Machine Learning and Data Engineering
+- **Personalized recommendations**: airport and route recommendations from nearest-neighbor retrieval over flight time-series and geospatial features.
+- **On-device inference**: the recommendation models run on the phone with **Core ML**.
+- **Geospatial recommendations**: across 100K airports and 10M+ points of interest, from a Python data pipeline that fetches, cleans and joins airport and point-of-interest data.
+- **Pilot assistant**: a fine-tuned LLM that gives flight performance recommendations.
+- **Stack**: Python (pandas, NumPy, SciPy, scikit-learn, PyTorch) for data and training; Core ML for deployment.
+
 ### iv - Messaging & Security
 - **Native Messaging**: Built from the ground up, our messaging feature is fully native and supports end-to-end encryption with 2048-bit keys, ensuring private and secure communication among users.
 - **Secure Data Handling with GCP**: Utilizing Google Cloud Platform's robust security features, Stratos ensures that all user data, including flight logs, photos, and personal information, is stored securely. GCP's encryption mechanisms automatically encrypt all data before it is written to disk with no additional action required from the user, providing strong protection against data breaches.
